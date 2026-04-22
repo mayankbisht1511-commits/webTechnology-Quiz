@@ -19,7 +19,7 @@ Move to the next question
 See your final score at the end
 
 🌐 Live View
-live preview - http://127.0.0.1:5500/quiz%20application.html
+live preview - http://10.98.16.5:5500/quiz%20application.html
 
 Connect With Me
 
