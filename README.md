@@ -23,4 +23,4 @@ live preview - http://127.0.0.1:5500/quiz%20application.html
 
 Connect With Me
 
-GitHub: https://github.com/mayankbisht1511-commits/webTechnology-Quiz/new/main?filename=README.md
+GitHub: https://github.com/mayankbisht1511-commits/webTechnology-Quiz
